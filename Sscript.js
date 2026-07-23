@@ -72,6 +72,12 @@ const songs = [
   cover: "covers/I_Will_Survive_-_Gloria_Gaynor.jpg"
 },
 {
+  name: "Gana_jab_dj_pe_baji.mp3",
+  title: "Gana jab dj pe baji",
+  artist: "Artist: Unknown",
+  cover: "covers/Gana_jab_dj_pe_baji.jpg"
+},
+{
   name: "best_mashup.mp3",
   title: "Best Mashup",
   artist: "Artist: Unknown",
