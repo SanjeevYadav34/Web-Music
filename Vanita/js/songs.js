@@ -1,8 +1,8 @@
 const songs = [
 {
-  name: "Gana_jab_dj_pe_baji.mp3",
-  title: "Gana jab dj pe baji",
+  name: "Shubh_-_Dior.mp3",
+  title: "Shubh - Dior",
   artist: "Artist: Unknown",
-  cover: "covers/Gana_jab_dj_pe_baji.jpg"
+  cover: "covers/Shubh_-_Dior.jpg"
 }
 ];
