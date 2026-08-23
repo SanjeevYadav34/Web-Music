@@ -12,6 +12,12 @@ const songListDiv = document.getElementById("songList");
 
 const songs = [
 {
+  name: "Shubh_-_Dior.mp3",
+  title: "Shubh - Dior",
+  artist: "Artist: Unknown",
+  cover: "covers/Shubh_-_Dior.jpg"
+},
+{
   name: "Gal_Sun_Lyrics_-_Sabat_Batin_ft._Rackstar_|_@VibePillMusic.mp3",
   title: "Gal Sun Lyrics - Sabat Batin ft. Rackstar | @VibePillMusic",
   artist: "Artist: Unknown",
